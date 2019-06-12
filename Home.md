@@ -1,26 +1,28 @@
 > 本文档介绍 fast-admin 各项开发规划
+>
+> 欢迎感兴趣的朋友加入，领取开发任务或贡献代码
 
 
 ## 扩展库开发规划
 
 名称|项目地址|备注|主开发成员
 --|:--:|--:|--:
-TBuilder| - | - | -
-DBuilder| - | - | -
-三方登录| - | - | -
-在线支付| - | - | -
-对象存储| - | - | -
-短信发送| - | - | -
+TBuilder|  |  | 
+DBuilder|  |  | 
+三方登录|  |  | 
+在线支付|  |  | 
+对象存储|  |  | 
+短信发送|  |  | 
 
 
 ## 模块开发规划
 
 名称|项目地址|备注|主开发成员
 --|:--:|--:|--:
-CMS| - | - | -
-BBS| - | - | -
-Shop| - | - | -
-微信公众号管理| - | - | -
+CMS|  |  | 
+BBS|  |  | 
+Shop|  |  | 
+微信公众号管理|  |  | 
 
 
 
@@ -29,9 +31,9 @@ Shop| - | - | -
 
 名|备注|主设计成员
 --|:--:|--:
-FastLaravel logo| - | - 
-FastLaravel 官网| - | - 
-TBuilder logo| - | - 
-DBuilder logo| - | - 
+FastLaravel logo|  |  
+FastLaravel 官网|  |  
+TBuilder logo|  |  
+DBuilder logo|  |  
 
 
